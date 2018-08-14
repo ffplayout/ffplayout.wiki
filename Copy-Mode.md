@@ -1,0 +1,1 @@
+Copy Mode is not recommended for longer running. It also work only, when all files has the same encoding settings and the codecs are compatible with mpegts. 
