@@ -2,7 +2,7 @@
 In all my tests MPEG-TS was the only format which worked for piping. All other formats ended up in A/V sync problems, or non monotonically errors.
 
 ## Codecs
-mpeg-ts is very selective when it comes to supported codecs. 
+**MPEG-TS** is very selective when it comes to supported codecs. 
 ### Video:
 The only lossless video codec is **dirac (VC-2)**. This one is quite interesting, but has not been tested extensively, because it consumes up to 5 times as much CPU power compared to MPEG2. On current hardware this shouldn't be a problem, but in the cloud it can be.
 **H264** is also supported, but is more complex, often needs a lot of CPU power and has often caused problems during testing.
