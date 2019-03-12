@@ -1,11 +1,7 @@
-Welcome to the ffplayout wiki!
+## Welcome to the ffplayout wiki!
 
-Here are some experience I make, while all the test I made:
+For information about workaround, pre- and post-compression and why I take some decisions, take a look in:
 
-* pre-encoding with mpeg2/mpgets is the most stable solution
-  * rawvideo brings even less warnings, but video and audio runs out of sync
-  * ismv runs relative smooth to, but same issue - runs out of sync
-  * x264/mpegts could work, but I got more warnings and errors and it needs more CPU power
-  * matroska have not bring good results to
-* pre-encoding with minimum two threads works good, one thread brings errors
-* over 24 hours playing it can happen that we get a time shift from around 5-14 seconds
+* [Copy Mode](https://github.com/jb-alvarado/ffplayout/wiki/Copy-Mode) 
+* [Lossy vs. Lossless Pre-Compression](https://github.com/jb-alvarado/ffplayout/wiki/Lossy-vs.-Lossless-Pre-Compression)  
+* [URL / Live Source](https://github.com/jb-alvarado/ffplayout/wiki/URL---Live-Source)
