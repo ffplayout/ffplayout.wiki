@@ -1,6 +1,6 @@
 ## Here are some rules you should follow:
 - don't mix frame rates, and use only those that are specified in the config
-- do not use clips that cannot be pre-compressed faster than real-time (exception - see [URL / Live Source](https://github.com/jb-alvarado/ffplayout/wiki/URL---Live-Source))
+- do not use clips that cannot be pre-compressed faster than real-time (exception - see [URL/Live Source](https://github.com/jb-alvarado/ffplayout/wiki/URL---Live-Source))
 - avoid unnecessary filtering, which would take up more CPU power, prefer to spread your clips first
 - use only the same aspect ratio
 - do not mix interlace and progressive material (only progressive is best)
