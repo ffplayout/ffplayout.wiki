@@ -4,3 +4,4 @@
 - avoid unnecessary filtering, which would take up more CPU power, prefer to spread your clips first
 - use only the same aspect ratio
 - do not mix interlace and progressive material (only progressive is best)
+- be sure that all video clips has an audio line!
