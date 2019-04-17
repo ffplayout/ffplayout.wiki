@@ -9,7 +9,7 @@ In Shell, the principle would be mapped to something like this:
 ```Bash
 for i in *.mp4; do
    ffmpeg -i "$i" -s 1280x720 -c:v mpeg2video -b:v 50M -c:a s302m -strict -2 -ar 48k -f mpegts -;
-done | pipebuffer -s 32000 | ffmpeg -i pipe:0 -c:v libx264 -c:a aac -ar 44100 -f flv rtmp://exmaple.org/live/stream
+done | pipebuffer -s 32000k | ffmpeg -i pipe:0 -c:v libx264 -c:a aac -ar 44100 -f flv rtmp://exmaple.org/live/stream
 ```
 
 For information about workaround, pre- and post-compression and why I take some decisions, take a look in:
