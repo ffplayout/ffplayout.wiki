@@ -3,14 +3,13 @@ Videos from url are videos where you can watch directly in browser or download, 
 
 https://example.org/big_buck_bunny.webm
 
-This is less problematic, because most time it have a duration information and it is faster playable then a real live stream source. Of course avoid seeking because it can take to much time, so our buffer will underflow. 
+This is less problematic, because most time it have a duration information and it is faster playable then a real live stream source. Of course avoid seeking because it can take to much time. 
 
 ### 2. Live Stream as Source
 Livestreams like over rtmp in general should be possible to grab and re- stream, but have in mind:
 * it have no duration information
 * seek is not possible
 * a proper out point must be define
-* it can only pre- compress in real time, that means we have no extra material in buffer
-* because of the buffer problem there should come before and after the live source a normal clip to fill the buffer
+* it can only pre- compress in real time, what can be problematic
  
  
