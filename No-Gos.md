@@ -5,3 +5,4 @@
 - use only the same aspect ratio
 - do not mix interlace and progressive material (only progressive is best)
 - be sure that all video clips has an audio line! (even when is just silents)
+- the difference in source clips from audio and video duration should not be bigger then a second
