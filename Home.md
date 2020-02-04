@@ -17,5 +17,6 @@ For information about workaround, pre- and post-compression and why I take some 
 * [Loop Clip](https://github.com/ffplayout/ffplayout-engine/wiki/Loop-Clip)
 * [Lossy vs. Lossless Pre-Compression](https://github.com/jb-alvarado/ffplayout/wiki/Lossy-vs.-Lossless-Pre-Compression)  
 * [Remote URL Source](https://github.com/ffplayout/ffplayout-engine/wiki/Remote-URL-Source)
+* [The Configuration File](https://github.com/ffplayout/ffplayout-engine/wiki/The-Configuration-File)
 * [Watch Folder](https://github.com/ffplayout/ffplayout-engine/wiki/Watch-Folder)
 * [Windows OS](https://github.com/jb-alvarado/ffplayout/wiki/Windows-OS)
