@@ -14,6 +14,7 @@ done | ffmpeg -i pipe:0 -c:v libx264 -c:a aac -ar 44100 -f flv rtmp://exmaple.or
 
 For information about workaround, pre- and post-compression and why I take some decisions, take a look in:
 
+* [Different Ways of Playlist Handling](https://github.com/ffplayout/ffplayout-engine/wiki/Different-Ways-of-Playlist-Handling)
 * [Loop Clip](https://github.com/ffplayout/ffplayout-engine/wiki/Loop-Clip)
 * [Lossy vs. Lossless Pre-Compression](https://github.com/jb-alvarado/ffplayout/wiki/Lossy-vs.-Lossless-Pre-Compression)  
 * [Remote URL Source](https://github.com/ffplayout/ffplayout-engine/wiki/Remote-URL-Source)
