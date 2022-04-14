@@ -22,6 +22,6 @@ When you want to have for example only 10 hours long playlist, and playing them 
 A third scenario is, when you pass a playlist as argument to ffplayout:
 
 ```
-./ffplayout.py -p playlist.json
+./ffplayout -p playlist.json
 ```
 In this case, ffplayout will loop the playlist endless.
